@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <meta
+    name="description"
+    content="Student portfolio of Nishanth S, an Electronics and Communication Engineering student specializing in Data Science, with interests in core electronics and IoT."
+  >
+
+  <meta name="theme-color" content="#0b1739">
+
+  <title>Nishanth S | Student Portfolio</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Load data before the main JavaScript file -->
+  <script src="data.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <a class="skip-link" href="#main-content">
+    Skip to content
+  </a>
+
+  <!-- ================= NAVIGATION ================= -->
+
+  <header class="site-header">
+
+    <nav class="navbar container" aria-label="Main navigation">
+
+      <a class="brand" href="#home" id="brand">
+        Portfolio
+      </a>
+
+      <div class="nav-controls">
+
+        <button
+          id="theme-toggle"
+          class="icon-button"
+          type="button"
+          aria-label="Switch color theme"
+          title="Toggle light or dark mode"
+        >
+          ☾
+        </button>
+
+        <button
+          id="menu-toggle"
+          class="icon-button menu-toggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+      </div>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+    </nav>
+
+  </header>
+
+  <main id="main-content">
+
+    <!-- ================= HERO ================= -->
+
+    <section id="home" class="hero">
+
+      <div class="container hero-layout">
+
+        <div class="hero-content">
+
+          <p class="eyebrow">STUDENT PORTFOLIO</p>
+
+          <h1 id="hero-name"></h1>
+
+          <p class="hero-tagline" id="hero-tagline"></p>
+
+          <div class="button-group">
+
+            <a class="button button-primary" href="#certificates">
+              View Certificates
+            </a>
+
+            <a class="button button-outline" href="#contact">
+              Contact Me
+            </a>
+
+          </div>
+
+        </div>
+
+        <div class="hero-photo-wrap">
+
+          <img
+            id="profile-photo"
+            class="profile-photo"
+            alt="Student profile photo"
+            width="320"
+            height="320"
+            fetchpriority="high"
+          >
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+
+    <section id="about" class="section">
+
+      <div class="container">
+
+        <div class="section-heading">
+          <p class="eyebrow">01 / PROFILE</p>
+          <h2>About Me</h2>
+        </div>
+
+        <div class="panel about-panel" id="about-content"></div>
+
+      </div>
+
+    </section>
+
+    <!-- ================= EDUCATION ================= -->
+
+    <section id="education" class="section section-alt">
+
+      <div class="container">
+
+        <div class="section-heading">
+          <p class="eyebrow">02 / ACADEMICS</p>
+          <h2>Education</h2>
+        </div>
+
+        <div id="education-content"></div>
+
+      </div>
+
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+
+    <section id="skills" class="section">
+
+      <div class="container">
+
+        <div class="section-heading">
+          <p class="eyebrow">03 / EXPERTISE</p>
+          <h2>Technical Skills</h2>
+        </div>
+
+        <div id="skills-grid" class="skills-grid"></div>
+
+      </div>
+
+    </section>
+
+    <!-- ================= CERTIFICATES ================= -->
+
+    <section id="certificates" class="section section-alt">
+
+      <div class="container">
+
+        <div class="section-heading">
+          <p class="eyebrow">04 / LEARNING</p>
+          <h2>Certificates</h2>
+          <p class="section-description">
+            Courses, simulations and learning milestones.
+          </p>
+        </div>
+
+        <div
+          id="certificate-filters"
+          class="filter-group"
+          role="group"
+          aria-label="Filter certificates by category"
+        ></div>
+
+        <p id="certificate-count" class="muted" aria-live="polite"></p>
+
+        <div id="certificate-grid" class="certificate-grid"></div>
+
+      </div>
+
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+
+    <section id="projects" class="section">
+
+      <div class="container">
+
+        <div class="section-heading">
+          <p class="eyebrow">05 / WORK</p>
+          <h2>Projects</h2>
+        </div>
+
+        <div id="project-grid" class="project-grid"></div>
+
+      </div>
+
+    </section>
+
+    <!-- ================= ACHIEVEMENTS ================= -->
+
+    <section
+      id="achievements"
+      class="section section-alt"
+      hidden
+    >
+
+      <div class="container">
+
+        <div class="section-heading">
+          <h2>Achievements</h2>
+        </div>
+
+        <div id="achievement-grid" class="project-grid"></div>
+
+      </div>
+
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+
+    <section id="contact" class="section contact-section">
+
+      <div class="container">
+
+        <div class="section-heading">
+          <p class="eyebrow">06 / CONNECT</p>
+          <h2>Contact Me</h2>
+        </div>
+
+        <div id="contact-links" class="button-group"></div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+
+  <footer class="site-footer">
+
+    <div class="container">
+      <p id="footer-text"></p>
+    </div>
+
+  </footer>
+
+  <!-- ================= CERTIFICATE LIGHTBOX ================= -->
+
+  <dialog
+    id="certificate-dialog"
+    class="lightbox"
+    aria-labelledby="lightbox-title"
+  >
+
+    <div class="lightbox-content">
+
+      <button
+        id="close-lightbox"
+        class="close-button"
+        type="button"
+        aria-label="Close certificate preview"
+      >
+        ×
+      </button>
+
+      <h2 id="lightbox-title"></h2>
+
+      <img id="lightbox-image" alt="">
+
+      <div id="lightbox-details"></div>
+
+    </div>
+
+  </dialog>
+
+  <noscript>
+    <p class="container">
+      Please enable JavaScript to view this portfolio.
+    </p>
+  </noscript>
+
+</body>
+
+</html>
